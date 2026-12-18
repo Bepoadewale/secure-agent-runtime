@@ -62,6 +62,10 @@ make clean-local
 
 See [architecture](docs/architecture.md), [local development](docs/local-development.md), [security model](docs/security-model.md), [observability](docs/observability.md), and [validation evidence](docs/VALIDATION.md).
 
+The experimental [Python optimisation evaluator](docs/optimizer.md) compares a
+single supplied function against a trusted correctness oracle in offline Docker
+containers. Automated candidate generation and the 100-trial study are future work.
+
 ## Temporary public trace demo
 
 `make public-demo` boots the local runtime, runs its observability fixture, and prints a temporary Cloudflare Quick Tunnel URL for Jaeger. It uses no Cloudflare account, named tunnel, or persistent credential; the URL changes every run and must never be committed. It is public access to a disposable trace view, so share only during a controlled demonstration. `Ctrl-C` stops only the tunnel; `make clean-local` removes project-owned resources.

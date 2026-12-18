@@ -21,6 +21,10 @@ P0 blocks `PORTFOLIO COMPLETE — LOCAL-FIRST SCOPE`. Do not select P1/P2 polish
 
 # P2 — Enhancements
 
+- Extend the experimental integer-sum evaluator into an execution-guided optimiser:
+  model-generated candidates, durable trial evidence, protected holdout management,
+  independent harness tamper tests, a 100-trial experiment, and useful function-level
+  timing remain incomplete. See `docs/optimizer.md` for the tested first slice.
 - Expand `agentctl` to submit, run, cancel, and retrieve artifacts through the API.
 - Add a small operator UI for task/audit inspection.
 
