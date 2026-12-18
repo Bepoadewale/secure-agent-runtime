@@ -15,4 +15,13 @@
 | Production Kubernetes sandbox jobs | 📐 ARCHITECTURE / CONTRACT ONLY | kind validates only the hardened control-plane API |
 | Enterprise OIDC and secret manager | 📋 ROADMAP | local synthetic fixtures only |
 
-GitHub Actions `test`, `supply-chain`, and Docker-backed `local-e2e` are green for the final PR revision.
+GitHub Actions `test`, `supply-chain`, and Docker-backed `local-e2e` passed for the
+previously completed runtime baseline.
+
+## Experimental Python optimisation evaluator
+
+One integer-sum task can now compare a supplied Python candidate with a fixed
+baseline in fresh offline Docker containers. A host-side oracle checks separate
+training and holdout cases before reporting median wall time. This is an initial
+slice, not an automated model-driven optimiser or a completed 100-trial study.
+See [optimizer.md](optimizer.md) for timing and isolation limitations.
